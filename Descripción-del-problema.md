@@ -1,0 +1,5 @@
+Es necesario desarrollar una aplicacion de escritorio que funcione a modo de galeria de fotos, con el objetivo de poner en practica conceptos relacionados con algoritmos de compresion, bases de datos y dispistivos de almacenamiento.
+
+Esta aplicacion debera permitir al usuario el cargado y visualizacion de imagenes con su correspondiente informacion (metadata), esto con el fin de que el usuario pueda guardar dichas imagenes y accesar a ellas de un modo eficaz y rapido.
+
+Para el guardado de dichas imagenes es necesario que estas sean comprimidas mediante un algoritmo de Huffman (junto con todas sus funciones) y guardadas mediante la metodologia RAID5 (junto con todas sus funcionalidades), ademas, en el caso de la informacion de las imagenes, esta debera guardarse, en conjunto con la informacion de inicio de sesion del usuario, en una base de datos, para la cual, debera implementarse un sistema de base de datos utilizando MongoDB, en adicion a todas las funcionalidades necearias para su respectiva administracion y acceso.
