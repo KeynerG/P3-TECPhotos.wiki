@@ -1,1 +1,1 @@
-DC
+![](https://media.discordapp.net/attachments/507966132259389451/913844777273933844/TECPhotos_-_UML.png?width=1114&height=660)
