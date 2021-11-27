@@ -1,9 +1,9 @@
-## [Registro de álbumes del usuario]()
-Se implementó un [QMap]() en la clase [DataManager](https://github.com/KeynerG/P3-TECPhotos/blob/main/src/Communication/DataManager.cpp) con el objetivo de almacenar, de un modo superficial y con mínima información, los álbumes que posee el usuario activo, de este modo, se facilita la identificación de las galerías que se deben mostrar gráficamente y el cargado de las imágenes pertenecientes a las diferentes galerías.
+## [Registro de álbumes del usuario](https://github.com/KeynerG/P3-TECPhotos/blob/main/src/Communication/DataManager.h)
+Se implementó un [QMap](https://github.com/KeynerG/P3-TECPhotos/blob/7671b3d229fb6f3aa925fcc3eac6593e4de88de9/src/Communication/DataManager.h#L68) en la clase [DataManager](https://github.com/KeynerG/P3-TECPhotos/blob/main/src/Communication/DataManager.h) con el objetivo de almacenar, de un modo superficial y con mínima información, los álbumes que posee el usuario activo, de este modo, se facilita la identificación de las galerías que se deben mostrar gráficamente y el cargado de las imágenes pertenecientes a las diferentes galerías.
 
-## [Creación del arbol binario para la compresión]()
-Para el algoritmo de compresión utilizamos una estructura de [nodo]() con dos hijos, izquierdo y derecho, esta estructura de nodo nos permite armar un arbol binario de manera que podemos recorrerlo y establecer los códigos de los carácteres.
+## [Creación del arbol binario para la compresión](https://github.com/KeynerG/P3-TECPhotos/blob/7671b3d229fb6f3aa925fcc3eac6593e4de88de9/src/HuffmanCoding/HuffmanCompression.cpp#L15)
+Para el algoritmo de compresión utilizamos una estructura de [nodo](https://github.com/KeynerG/P3-TECPhotos/blob/7671b3d229fb6f3aa925fcc3eac6593e4de88de9/src/HuffmanCoding/HuffmanCompression.h#L27) con dos hijos, izquierdo y derecho, esta estructura de nodo nos permite armar un arbol binario de manera que podemos recorrerlo y establecer los códigos de los carácteres.
 
-## [Diccionario de códigos y carácteres]()
+## [Diccionario de códigos y carácteres](https://github.com/KeynerG/P3-TECPhotos/blob/7671b3d229fb6f3aa925fcc3eac6593e4de88de9/src/HuffmanCoding/HuffmanCompression.cpp#L43)
 
-Una vez se completa el arbol binario en el algoritmo de compresión utilizamos un [QMap]() para poder guardar keys y values siendo estos los carácteres y los códigos binarios respectivamente. Esta estructura nos permite acceder fácilmente a los carácteres y sus códigos correspondientes en una sola variable y nos ayuda a poder guardar los datos en un cml de manera sencilla.
+Una vez se completa el arbol binario en el algoritmo de compresión utilizamos un [QMap](    unordered_map<char, int> freq;) para poder guardar keys y values siendo estos los carácteres y los códigos binarios respectivamente. Esta estructura nos permite acceder fácilmente a los carácteres y sus códigos correspondientes en una sola variable y nos ayuda a poder guardar los datos en un cml de manera sencilla.
