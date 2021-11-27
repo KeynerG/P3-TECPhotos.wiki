@@ -1,1 +1,1 @@
-![](https://media.discordapp.net/attachments/507966132259389451/913845684728369232/TECPhotos_-_UML.png?width=1243&height=660)
+![](https://media.discordapp.net/attachments/900853145712861255/914037834237747200/P3_-_GalleryTEC_-_UML.png?width=745&height=660)
