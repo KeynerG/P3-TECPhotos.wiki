@@ -3,7 +3,7 @@ Welcome to the TECPhotos wiki!
 # Proyecto - TECPhotos
 
 ### DEMO
-![DEMO]()
+![DEMO](https://github.com/KeynerG/P3-TECPhotos/blob/main/docs/TECPhotos-DEMO.gif)
 
 ### Institución
 [Instituto Tecnológico de Costa Rica](https://www.tec.ac.cr/)
