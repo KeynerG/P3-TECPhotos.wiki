@@ -6,4 +6,4 @@ Para el algoritmo de compresión utilizamos una estructura de [nodo](https://git
 
 ## [Diccionario de códigos y carácteres](https://github.com/KeynerG/P3-TECPhotos/blob/7671b3d229fb6f3aa925fcc3eac6593e4de88de9/src/HuffmanCoding/HuffmanCompression.cpp#L43)
 
-Una vez se completa el arbol binario en el algoritmo de compresión utilizamos un [QMap](    unordered_map<char, int> freq;) para poder guardar keys y values siendo estos los carácteres y los códigos binarios respectivamente. Esta estructura nos permite acceder fácilmente a los carácteres y sus códigos correspondientes en una sola variable y nos ayuda a poder guardar los datos en un cml de manera sencilla.
+Una vez se completa el arbol binario en el algoritmo de compresión utilizamos un [QMap](https://github.com/KeynerG/P3-TECPhotos/blob/7671b3d229fb6f3aa925fcc3eac6593e4de88de9/src/HuffmanCoding/HuffmanCompression.cpp#L46) para poder guardar keys y values siendo estos los carácteres y los códigos binarios respectivamente. Esta estructura nos permite acceder fácilmente a los carácteres y sus códigos correspondientes en una sola variable y nos ayuda a poder guardar los datos en un cml de manera sencilla.
