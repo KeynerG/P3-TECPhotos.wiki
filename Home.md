@@ -1,5 +1,3 @@
-Welcome to the TECPhotos wiki!
-
 # Proyecto - TECPhotos
 
 ### DEMO
