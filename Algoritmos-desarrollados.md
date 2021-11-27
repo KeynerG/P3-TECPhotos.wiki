@@ -14,9 +14,11 @@ Para este método necesitaremos un id asociado a la imagen que cargaremos desde 
 
 # [RAID 5](https://github.com/KeynerG/P3-TECPhotos/blob/main/src/RAID5/RAID.h)
 
-## [Guardado de imágenes y partición de paridad]()
+## [Guardado de imágenes y partición de paridad](https://github.com/KeynerG/P3-TECPhotos/blob/7671b3d229fb6f3aa925fcc3eac6593e4de88de9/src/RAID5/RAID.cpp#L261)
 
 Para el guardado de las imágenes el programa recibe la imagen anteriormente comprimida por el algoritmo de Huffman, por lo que procede a [separar y guardar](https://github.com/KeynerG/P3-TECPhotos/blob/7671b3d229fb6f3aa925fcc3eac6593e4de88de9/src/RAID5/RAID.cpp#L261) dicha imagen comprimida en tres particiones de un mismo tamaño, posteriormente se [genera la partición de paridad](https://github.com/KeynerG/P3-TECPhotos/blob/7671b3d229fb6f3aa925fcc3eac6593e4de88de9/src/RAID5/RAID.cpp#L41) utilizando el método [XOR](https://github.com/KeynerG/P3-TECPhotos/blob/7671b3d229fb6f3aa925fcc3eac6593e4de88de9/src/RAID5/RAID.cpp#L58), el resultado de este procedimiento se guarda del mismo modo que se hizo con las anteriores particiones. En este caso se utilizó el formato .txt para el guardado de las particiones (inclusive la partición de paridad).
+
+## [Regeneracion de una particion](https://github.com/KeynerG/P3-TECPhotos/blob/7671b3d229fb6f3aa925fcc3eac6593e4de88de9/src/RAID5/RAID.cpp#L118)
 
 En caso de ser necesario, este algoritmo es capaz de [regenerar una partición perdida](https://github.com/KeynerG/P3-TECPhotos/blob/7671b3d229fb6f3aa925fcc3eac6593e4de88de9/src/RAID5/RAID.cpp#L118), esto en caso de que alguna de las particiones desaparezca o no fuese accesible o útil; dicha función, del mismo modo que a la hora de guardar la información, utiliza el algoritmo [XOR](https://github.com/KeynerG/P3-TECPhotos/blob/7671b3d229fb6f3aa925fcc3eac6593e4de88de9/src/RAID5/RAID.cpp#L161) para restaurar la partición faltante, de esta forma todas las imágenes podrán contar con todas sus particiones en caso de ser requeridas.
 
