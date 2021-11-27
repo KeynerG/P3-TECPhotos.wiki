@@ -1,4 +1,4 @@
-# Proyecto - TECPhotos
+# TECPhotos
 
 ### DEMO
 ![DEMO](https://github.com/KeynerG/P3-TECPhotos/blob/main/docs/TECPhotos-DEMO.gif)
